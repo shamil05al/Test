@@ -1,0 +1,6 @@
+branch = 'release'
+name = 'LocalPlayer'
+gtapath = 'E:\GTA\Temp\GTA 3337'
+lastip = '127.0.0.1:7796'
+cachePath = 'cache'
+debug = false

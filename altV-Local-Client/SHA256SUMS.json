@@ -1,0 +1,509 @@
+{
+  "files": [
+    {
+      "path": "Configure-Client.cmd",
+      "size": 122,
+      "sha256": "0de22dcd65a4e6dd1b90f05395c7f3654fda9bef8a66cd02fdafc9b97de45ac8"
+    },
+    {
+      "path": "Configure-Client.ps1",
+      "size": 1698,
+      "sha256": "a9cb75f8127299c39ffd94889d6579fda03718823bc5aabdb8de3cf7aa9fc282"
+    },
+    {
+      "path": "LocalLauncher.exe",
+      "size": 360960,
+      "sha256": "c3f4e7f8ba987c90801bf45f5465faa7519d4f39d6328b54c71315b436e093af"
+    },
+    {
+      "path": "ORIGIN.json",
+      "size": 20296,
+      "sha256": "541975f0d8ffe2f52b44220b672626a9092ef00910dd2d72a97db5cfb8a04351"
+    },
+    {
+      "path": "README.md",
+      "size": 2081,
+      "sha256": "162560b9a63d3b15ef7008f7ebcf45cf4f9f65045c4e97efee7007b3ac50d685"
+    },
+    {
+      "path": "Start-Client.cmd",
+      "size": 42,
+      "sha256": "005d2f026c7d0cc8f1041279e68d267024aa9a09f140abd116ec03633d9e0b48"
+    },
+    {
+      "path": "Start-Local.cmd",
+      "size": 72,
+      "sha256": "59fc1f831e2c93324f77ea652a7630c4c14827f4bab98f51caa407ce1b2a6fc6"
+    },
+    {
+      "path": "TEST-RESULT.md",
+      "size": 2077,
+      "sha256": "e8b3c023291870898da3a81a02d983291e97831f5b21e9aa68d064238fe0a724"
+    },
+    {
+      "path": "altv-client.dll",
+      "size": 30309480,
+      "sha256": "9576d210984f3849874d4fc902f7b3073f7f9c02804d3ff6dc3fe9aa53497080"
+    },
+    {
+      "path": "altv-launcher-patcher.dll",
+      "size": 288360,
+      "sha256": "816818b1fa86b624f135f6ae5831c40879118d832e8189b2cf23c4faa387b1a1"
+    },
+    {
+      "path": "altv.exe",
+      "size": 9212536,
+      "sha256": "81b1ecfa2e9d6ca98f590b699cf377a2f43d51563547fbdbd24b07c85affcea6"
+    },
+    {
+      "path": "altv.toml",
+      "size": 133,
+      "sha256": "7158ab64291e5ecfa54d369a842f2430e0990e60c3ae158226d33c0166fa1c24"
+    },
+    {
+      "path": "cef/altv-webengine.exe",
+      "size": 547944,
+      "sha256": "da42a346cb5ad640c7341f60ebcc061ce59cf60b96b8a6901c9ff21742e830a7"
+    },
+    {
+      "path": "cef/locales/af.pak",
+      "size": 561208,
+      "sha256": "35a64969977f6cad5d14eee56d5730ea682b92f0daba30515fa0bdc66c301d51"
+    },
+    {
+      "path": "cef/locales/am.pak",
+      "size": 902083,
+      "sha256": "c7bc9c7dff4c4a8c7ebd2473ce2a0fcf60390775652e52f0c5e2d11206a3fb77"
+    },
+    {
+      "path": "cef/locales/ar.pak",
+      "size": 993180,
+      "sha256": "58ea5f761e24ecca4e39205f4c937c0436b4c861ce9a784bf568716ef56f0907"
+    },
+    {
+      "path": "cef/locales/bg.pak",
+      "size": 1028875,
+      "sha256": "f9e3be22181a0ed4751cbf4f86471d0aaaf9f17f9f9b8823ad5e358800cddac6"
+    },
+    {
+      "path": "cef/locales/bn.pak",
+      "size": 1321037,
+      "sha256": "6ff01cd92ad011c62ea81575e3af11bf54680cf23654dc8cc20d8297688cd3e7"
+    },
+    {
+      "path": "cef/locales/ca.pak",
+      "size": 637121,
+      "sha256": "5fa23f8e375b5e3e97e9fa7f2b5fe9e946b13aa4bf4f34059860a5b7e440a1f2"
+    },
+    {
+      "path": "cef/locales/cs.pak",
+      "size": 649213,
+      "sha256": "1b84f9d9136c6b4f65b886bf970e5908a1e64c6570884c955344a8dd256fb488"
+    },
+    {
+      "path": "cef/locales/da.pak",
+      "size": 590764,
+      "sha256": "39cbf64a0ae092cda4e46b53b2b227960d472fb3aa3cd851e0ab72d31c59e058"
+    },
+    {
+      "path": "cef/locales/de.pak",
+      "size": 635462,
+      "sha256": "ac8437545b64f2e2012494255ad97c8bc15f96b318454ed2b8f129923376f3e1"
+    },
+    {
+      "path": "cef/locales/el.pak",
+      "size": 1125223,
+      "sha256": "c4d781a737d5402cc049bbf5f6d02bec0874c68cc217f788b21e20b9098634e1"
+    },
+    {
+      "path": "cef/locales/en-GB.pak",
+      "size": 512061,
+      "sha256": "115e1ad0048148036ee2f9c7bc0a099d11cb4fda981d30df2b872b5e40c0ea6f"
+    },
+    {
+      "path": "cef/locales/en-US.pak",
+      "size": 517076,
+      "sha256": "85bd0e493bb2e25c8b065f9f5373f577002ed4e6ee902c69b916602905cc0925"
+    },
+    {
+      "path": "cef/locales/es-419.pak",
+      "size": 622952,
+      "sha256": "322aa042436e0a8946ae289825d6b390c4fd152ba16b77fdba5e581335eec3fe"
+    },
+    {
+      "path": "cef/locales/es.pak",
+      "size": 620831,
+      "sha256": "808e04ed7267e33738952f141108526c518fd45036d119287634b18879523e71"
+    },
+    {
+      "path": "cef/locales/et.pak",
+      "size": 567072,
+      "sha256": "e31364729a12ec702ae69db460fc8addd0dff64299f9b69e3dc691be99a0229a"
+    },
+    {
+      "path": "cef/locales/fa.pak",
+      "size": 916632,
+      "sha256": "798a5989376ff1c8688af3e3f9f96b03563286c61f9b1419d68b04c5a020c30b"
+    },
+    {
+      "path": "cef/locales/fi.pak",
+      "size": 575631,
+      "sha256": "5a20ca1003cdc149495791ce9f63ad992cfff91e574c3f49ca958d0cf753ee0d"
+    },
+    {
+      "path": "cef/locales/fil.pak",
+      "size": 651307,
+      "sha256": "13d410e5131321036fe0fe8c412d15fb0654bcac8416b1dde6b56429a720b694"
+    },
+    {
+      "path": "cef/locales/fr.pak",
+      "size": 673149,
+      "sha256": "316304747a504ab2e8e24f80baaa0ea81e31ff9b282aee57def7c4fd80192746"
+    },
+    {
+      "path": "cef/locales/gu.pak",
+      "size": 1309773,
+      "sha256": "a3ec4341b27e39b6fa089893d557f0bfb4c3a7acd085205e74a64bc2025eefe8"
+    },
+    {
+      "path": "cef/locales/he.pak",
+      "size": 811061,
+      "sha256": "90547c32d49b8901e74e13e45cd4f5611aa245e2d9298d8843c32813a88ef89f"
+    },
+    {
+      "path": "cef/locales/hi.pak",
+      "size": 1389069,
+      "sha256": "cae5672eca633c9067f1d32f5013b3a8e8ad40daea4db3571529f9e06809856d"
+    },
+    {
+      "path": "cef/locales/hr.pak",
+      "size": 626079,
+      "sha256": "204c76fe04faceb38f3d6eea7be7d2420d75b5edad7713118fb5be7e34cd5fe3"
+    },
+    {
+      "path": "cef/locales/hu.pak",
+      "size": 673770,
+      "sha256": "2f2d0cedd1ebdd60219989f51e81853a8c0b793f5e08046db6dab22b716b49ec"
+    },
+    {
+      "path": "cef/locales/id.pak",
+      "size": 557514,
+      "sha256": "357b3940c6b8c0d060b62ff74ade04adf83aff0ff68978c209b7143707d67afe"
+    },
+    {
+      "path": "cef/locales/it.pak",
+      "size": 618432,
+      "sha256": "398927645845fe95d65694e08011975a5d6dcd309e377c6108f3386e1e86ad28"
+    },
+    {
+      "path": "cef/locales/ja.pak",
+      "size": 747656,
+      "sha256": "17cd18fc85b3fc318ee7be96fd5dd10747bdb54764ddd393d17a46c98afcc0bf"
+    },
+    {
+      "path": "cef/locales/kn.pak",
+      "size": 1484922,
+      "sha256": "b52e7a3bd1a999cb9b4ce92e9ca5d60f8519c1f298fda4d0dac351531fdf7c5e"
+    },
+    {
+      "path": "cef/locales/ko.pak",
+      "size": 631069,
+      "sha256": "34667854c62278548717c3fe58cd8d0915f0a1bd764ec2c025be40c0b38b352d"
+    },
+    {
+      "path": "cef/locales/lt.pak",
+      "size": 679093,
+      "sha256": "502fa8c089743e43cc0636ac1c720ad533166d6f905d388b937fac2a0d3f460f"
+    },
+    {
+      "path": "cef/locales/lv.pak",
+      "size": 678179,
+      "sha256": "bb2e65a13d685a695a54654387757d28a867d73f6ae6c177631467827e4a2e3e"
+    },
+    {
+      "path": "cef/locales/ml.pak",
+      "size": 1542597,
+      "sha256": "da248b0fc3517584a874ec393322a66664a893a6a81d0ea01bd7dff9af65dcae"
+    },
+    {
+      "path": "cef/locales/mr.pak",
+      "size": 1276508,
+      "sha256": "a90cf2c7a2d5db005afbf83e74dfe6669e40d3231461cc263f08a8671b2ef02f"
+    },
+    {
+      "path": "cef/locales/ms.pak",
+      "size": 584069,
+      "sha256": "dd355f18fcab9964a8bccaf1db2a224ff62eff4f26d8aece6ef32f735b4e6bdd"
+    },
+    {
+      "path": "cef/locales/nb.pak",
+      "size": 565334,
+      "sha256": "c45cace830cddeb99c0e87d4a75bb1150a32aafc0b92325a21a020dafe7cfa64"
+    },
+    {
+      "path": "cef/locales/nl.pak",
+      "size": 585889,
+      "sha256": "57fc1b31b989fc3c6cad34c71514c8b33d4fe880ba706a12a2fae2a65d2aa6c1"
+    },
+    {
+      "path": "cef/locales/pl.pak",
+      "size": 652844,
+      "sha256": "091aa2a05fc3471f2adae4d861200f586a8ddad903a894b0ec38e7270435b6be"
+    },
+    {
+      "path": "cef/locales/pt-BR.pak",
+      "size": 611978,
+      "sha256": "ecc0d115b3428d9328380bad26d41f0eee817ff8b220fabe1c7d88c85b739ce5"
+    },
+    {
+      "path": "cef/locales/pt-PT.pak",
+      "size": 616994,
+      "sha256": "c6a27acabe896f4a501e7eabdf418e7a976d56e8cd3ec46d2e499db3ae3b0ae2"
+    },
+    {
+      "path": "cef/locales/ro.pak",
+      "size": 637709,
+      "sha256": "ffd0b6d6e1c9fc9ad607226552eb91aae43c708df9b3b693173f2c5c0c1e391e"
+    },
+    {
+      "path": "cef/locales/ru.pak",
+      "size": 1044026,
+      "sha256": "13dc2e9a2827f66ff993c37718069c06d5f41ecf54692274732823a176adb7ef"
+    },
+    {
+      "path": "cef/locales/sk.pak",
+      "size": 659480,
+      "sha256": "04c212cfcc56775b5913bc680b31fda675a6e3dcb958974f995662f7acf99913"
+    },
+    {
+      "path": "cef/locales/sl.pak",
+      "size": 632595,
+      "sha256": "7ce475e09284aa6cc6a1f3813f5ef2abf2ffbd7115ff2149684b03c505bc6ecd"
+    },
+    {
+      "path": "cef/locales/sr.pak",
+      "size": 968767,
+      "sha256": "ffc256c283b082d7f8dc2a562f35905dbdb2271b61855ffac36ccd41c5e4a709"
+    },
+    {
+      "path": "cef/locales/sv.pak",
+      "size": 569958,
+      "sha256": "1f10d92cfc0bf79dcd7e3fbfd72393c2c7a70aca6ada4a5e1e4583dbd834dce2"
+    },
+    {
+      "path": "cef/locales/sw.pak",
+      "size": 600857,
+      "sha256": "dfd998baa6bf48c6270f252c1d2eb9ddbc0b27d5268ce7d5e0507a9cc81ca926"
+    },
+    {
+      "path": "cef/locales/ta.pak",
+      "size": 1535260,
+      "sha256": "1539144520950029890d1a628deaf49b253c707b47f5e5535425ebb5db1e590f"
+    },
+    {
+      "path": "cef/locales/te.pak",
+      "size": 1418730,
+      "sha256": "2e99aee23fcf15d8596d4e7f585e94ce3c97cda2cfe349889f8cc18199f8629a"
+    },
+    {
+      "path": "cef/locales/th.pak",
+      "size": 1193516,
+      "sha256": "9955cde321bd1649261e1a12fac62c563bb22db01784cae511b811d37bb8b81c"
+    },
+    {
+      "path": "cef/locales/tr.pak",
+      "size": 611773,
+      "sha256": "b1abee2fd8302f1510d04e76cf37fc81a01d43dddd293856fafe783f195fdd91"
+    },
+    {
+      "path": "cef/locales/uk.pak",
+      "size": 1044259,
+      "sha256": "54c23810227b32911887bbff7476dc34e876704bb9dfa364bcbe6b9e2f7543fc"
+    },
+    {
+      "path": "cef/locales/ur.pak",
+      "size": 910039,
+      "sha256": "90d12ff641f60cb1910ee17660dc249edf4bbc786796a20c4bb38561a49afa4a"
+    },
+    {
+      "path": "cef/locales/vi.pak",
+      "size": 724970,
+      "sha256": "edb1f78a95ead613e60ea37cecf15ffd86efb9ef357772cc98667956adfd89e5"
+    },
+    {
+      "path": "cef/locales/zh-CN.pak",
+      "size": 523692,
+      "sha256": "c504bbf6a6b97d9db8f97f0071d53d7fc8c2fed81ec341d6b34815011398790f"
+    },
+    {
+      "path": "cef/locales/zh-TW.pak",
+      "size": 520531,
+      "sha256": "17424daf3d4a4ed81a896169dbfea4e9cec3dfea7ebcf48fe432acf46a3cb23a"
+    },
+    {
+      "path": "launch_hold.dll",
+      "size": 104960,
+      "sha256": "7d4b8482bc93f5153ef5e81c3b09be6a45931ded06dad72cd27cc5db26dd4e7b"
+    },
+    {
+      "path": "libs/bass.dll",
+      "size": 160288,
+      "sha256": "94ff6f6d935292b6664779b06ddd6a63db274c962dc15e18723f9a46c5529d4f"
+    },
+    {
+      "path": "libs/bass_fx.dll",
+      "size": 96888,
+      "sha256": "d31c3b3218fca0be311d9a9f3cc74fd3a1d2fa94546f140949c63a35f49bf066"
+    },
+    {
+      "path": "libs/bassmix.dll",
+      "size": 35296,
+      "sha256": "5b4a9fe4667ca4698defb7a6a550b6d026aeb75b60bb47a5e2db71bc2eb54e2c"
+    },
+    {
+      "path": "libs/chrome_100_percent.pak",
+      "size": 690722,
+      "sha256": "d5b5a3b7eff9d02ab3b348f6ed70157a82a2e2d67f41b54d09f18e9ca87462be"
+    },
+    {
+      "path": "libs/chrome_200_percent.pak",
+      "size": 1086448,
+      "sha256": "54d514adb23172f74688a6f085bd6f37855d21b56edeabb36696803c5823c80f"
+    },
+    {
+      "path": "libs/chrome_elf.dll",
+      "size": 1448448,
+      "sha256": "9248af94f62dbe019a193af8c572c1aec84d5bd391ddc977b4a799d6135b2e22"
+    },
+    {
+      "path": "libs/d3dcompiler_47.dll",
+      "size": 4916728,
+      "sha256": "af7b99be1b8770c0e4d18e43b04e81d11bdeb667fa6b07ade7a88f4c5676bf9a"
+    },
+    {
+      "path": "libs/discord_game_sdk.dll",
+      "size": 3488768,
+      "sha256": "a6b6d7df00a58dc50248d91048578d0fe52182286b487ef89a961fd10467dbd1"
+    },
+    {
+      "path": "libs/dxcompiler.dll",
+      "size": 25773056,
+      "sha256": "d01d2a77822f73f4126dd469303cdffb715de4b8e2d357bb4430961a36e44977"
+    },
+    {
+      "path": "libs/dxil.dll",
+      "size": 1508360,
+      "sha256": "a5fe1d8d9caa2ff29daffd53f73a9a4e19c250351b2abe4fc7b57e60ce67ac68"
+    },
+    {
+      "path": "libs/freetype.dll",
+      "size": 831608,
+      "sha256": "a4f91533cd10cf51209e79085be4eddff1c2f0c23865bc76dbb3437a82e71302"
+    },
+    {
+      "path": "libs/icudtl.dat",
+      "size": 10464144,
+      "sha256": "9192f5453665fcfde180f1283f2fbccc477f4daa0081e3903ec02d9242721860"
+    },
+    {
+      "path": "libs/icudtl_v8.dat",
+      "size": 10717392,
+      "sha256": "f5170aa2b388d23bebf98784dd488a9bcb741470384a6a9a8d7a2638d768defb"
+    },
+    {
+      "path": "libs/legacy.dll",
+      "size": 99448,
+      "sha256": "50f9f09c17511618b9feb79ff4820ea9bd752820803f97f45bc522f6fe84062b"
+    },
+    {
+      "path": "libs/libEGL.dll",
+      "size": 494080,
+      "sha256": "20936913bd195e60e80e028b7fffc051335bfd1b9e376465a7b3bbfaea86ec9b"
+    },
+    {
+      "path": "libs/libGLESv2.dll",
+      "size": 8236032,
+      "sha256": "8e5acc41ccaa1d9305178d6d79a22c3da352d7aacef2a750f0255f46b7c1f223"
+    },
+    {
+      "path": "libs/libce2.dll",
+      "size": 226394112,
+      "sha256": "4b29d07e1aeb876efc0c02d12a3dc74278ba2f9d532b133864fbaf3e3318ce11"
+    },
+    {
+      "path": "libs/libcrypto-3-x64.dll",
+      "size": 3769464,
+      "sha256": "3bf1e908faa1058db1db67814a16e3837f99b9f254e5e5a6cee73464bac35943"
+    },
+    {
+      "path": "libs/libssl-3-x64.dll",
+      "size": 558200,
+      "sha256": "f18c0b66666e257a81bc3a72eac20528eba86412db2e665372f3a4e5854e5a2a"
+    },
+    {
+      "path": "libs/resources.pak",
+      "size": 8945807,
+      "sha256": "d719dc5592d67505802adafe26c196a21f604638b463c9f52747b72c79de127d"
+    },
+    {
+      "path": "libs/snapshot_blob.bin",
+      "size": 318150,
+      "sha256": "d79f3394ca71449739e9cf22b9a9f716b5a1ef790832b88e3cea21aef5cc7f37"
+    },
+    {
+      "path": "libs/symbolinfo.bin",
+      "size": 12,
+      "sha256": "b12411c5a69e087f0ebed634c862662cb225e42c4f4417fc78d79c8f2621b190"
+    },
+    {
+      "path": "libs/v8_context_snapshot.bin",
+      "size": 690349,
+      "sha256": "64fae92b41d8deb303eb0ec68dadd1acee39e3b6104ad371179b9a48d1624577"
+    },
+    {
+      "path": "libs/vk_swiftshader.dll",
+      "size": 5320704,
+      "sha256": "206a3c5b53b4c21786ddda265355aa644188b6680130de6184f67db0bd2b51c0"
+    },
+    {
+      "path": "libs/vk_swiftshader_icd.json",
+      "size": 106,
+      "sha256": "32d83ff113fef532a9f97e0d2831f8656628ab1c99e9060f0332b1532839afd9"
+    },
+    {
+      "path": "libs/vulkan-1.dll",
+      "size": 882176,
+      "sha256": "4f9861f905ade928619b4ee7410c7b5820e8aff50f8aa70cf24a4c2dbd3f3dd4"
+    },
+    {
+      "path": "libs/zlib1.dll",
+      "size": 98424,
+      "sha256": "dff3dff76c30be42857d70ac797ae26a499176e404c0ec25272f8321e0a8a66d"
+    },
+    {
+      "path": "official-client-manifest.json",
+      "size": 8075,
+      "sha256": "174adddefa1d58a648cc8635a1754bb27b209f6b45c06e3bb3aa5f91418364c2"
+    },
+    {
+      "path": "settings.ini",
+      "size": 204,
+      "sha256": "97a6a1f6b817f86fc1db457e5500923b6c0d97491e71c385b2f32fbeaf9db0eb"
+    },
+    {
+      "path": "source/LocalLauncher.cpp",
+      "size": 10575,
+      "sha256": "6532e15f8972ba4a60f399641dd3eaa18ef4a7a65a9c48acdf17e97a2cc28654"
+    },
+    {
+      "path": "source/cache_settings.h",
+      "size": 6428,
+      "sha256": "0deca9db79522dfbcf847dc9157de60e133290f2b1aab291709eea5ac4c4cfca"
+    },
+    {
+      "path": "source/launch_hold.cpp",
+      "size": 2089,
+      "sha256": "8f619e43a4d29f58f250b9d261430cf78648c299c3216f72f738ae6ee7cd4c25"
+    }
+  ]
+}

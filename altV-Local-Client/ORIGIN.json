@@ -1,0 +1,602 @@
+{
+  "version": "16.4.39",
+  "manifest_url": "https://web.archive.org/web/20260210102213id_/https://cdn.alt-mp.com/client/release/x64_win32/update.json",
+  "files": [
+    {
+      "file": "altv-client.dll",
+      "bytes": 30309480,
+      "sha1": "287a4443ae6234e27c10c56325886a8adbca9771",
+      "source": "web.archive.org",
+      "url": "https://web.archive.org/web/20260210191047id_/https://cdn.alt-mp.com/client/release/x64_win32/altv-client.dll"
+    },
+    {
+      "file": "altv-launcher-patcher.dll",
+      "bytes": 288360,
+      "sha1": "4a1a11f50d4c17de58d5fccb56efe919fa889a11",
+      "source": "web.archive.org",
+      "url": "https://web.archive.org/web/20260210102204id_/https://cdn.alt-mp.com/client/release/x64_win32/altv-launcher-patcher.dll"
+    },
+    {
+      "file": "cef/altv-webengine.exe",
+      "bytes": 547944,
+      "sha1": "371bc4015ee643e0bdd5b8efd7c4b7f19e62d290",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "libs/bass.dll",
+      "bytes": 160288,
+      "sha1": "cc108f6c1c388df614afa7f0e959caccf0cec97a",
+      "source": "web.archive.org",
+      "url": "https://web.archive.org/web/20250228131357id_/https://cdn.alt-mp.com/client/release/x64_win32/libs/bass.dll"
+    },
+    {
+      "file": "libs/bass_fx.dll",
+      "bytes": 96888,
+      "sha1": "4499a3fd16790753c481586e92da92150c074923",
+      "source": "web.archive.org",
+      "url": "https://web.archive.org/web/20250228025631id_/https://cdn.alt-mp.com/client/release/x64_win32/libs/bass_fx.dll"
+    },
+    {
+      "file": "libs/bassmix.dll",
+      "bytes": 35296,
+      "sha1": "761e613ea9c4c87b81d11d10bae172de4304d237",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "libs/chrome_100_percent.pak",
+      "bytes": 690722,
+      "sha1": "393a272b010bb52013063ec9a8fe31dbbb17d83c",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "libs/chrome_200_percent.pak",
+      "bytes": 1086448,
+      "sha1": "497c5898110e4b0b76a5377ec3c4f62210ac4670",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "libs/chrome_elf.dll",
+      "bytes": 1448448,
+      "sha1": "8faf9b5a063dfc24383d9a4a9fc91825ccdd3117",
+      "source": "web.archive.org",
+      "url": "https://web.archive.org/web/20250228030916id_/https://cdn.alt-mp.com/client/release/x64_win32/libs/chrome_elf.dll"
+    },
+    {
+      "file": "libs/d3dcompiler_47.dll",
+      "bytes": 4916728,
+      "sha1": "57a96f6fb326ba65b7f7016242132b3f9464c7a3",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "libs/discord_game_sdk.dll",
+      "bytes": 3488768,
+      "sha1": "914e01743c7591beb79a61417b262caeb23e2c20",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "libs/dxcompiler.dll",
+      "bytes": 25773056,
+      "sha1": "9eb48efbe247c5b7a8e3a3d661a70a98df610e85",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "libs/dxil.dll",
+      "bytes": 1508360,
+      "sha1": "de711585acfe49c510b500328803d3a411a4e515",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "libs/freetype.dll",
+      "bytes": 831608,
+      "sha1": "d957fd6e5b03ceb56ba46a8f842775d2b9fd4af8",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "libs/icudtl.dat",
+      "bytes": 10464144,
+      "sha1": "744d66d96d317976a83233adec0f50ca452fe82d",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "libs/icudtl_v8.dat",
+      "bytes": 10717392,
+      "sha1": "a8539fc5a233558edfa264a34f7af6187c3f0d4f",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "libs/legacy.dll",
+      "bytes": 99448,
+      "sha1": "1f3296b0e3e15f6046d2e3269d4a757f5942375f",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "libs/libEGL.dll",
+      "bytes": 494080,
+      "sha1": "96abad87f1cb2e860c2d11b28996e4c19098663b",
+      "source": "web.archive.org",
+      "url": "https://web.archive.org/web/20250228033847id_/https://cdn.alt-mp.com/client/release/x64_win32/libs/libEGL.dll"
+    },
+    {
+      "file": "libs/libGLESv2.dll",
+      "bytes": 8236032,
+      "sha1": "d76ed5076a06931c89d02ffd6ca84967584b10d5",
+      "source": "web.archive.org",
+      "url": "https://web.archive.org/web/20250312131616id_/https://cdn.alt-mp.com/client/release/x64_win32/libs/libGLESv2.dll"
+    },
+    {
+      "file": "libs/libce2.dll",
+      "bytes": 226394112,
+      "sha1": "1affc48a243bc183076544bf46c94f4cae1becb9",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "libs/libcrypto-3-x64.dll",
+      "bytes": 3769464,
+      "sha1": "34d97d62bdab18a0b29bf1c715bc87884edb7ad0",
+      "source": "web.archive.org",
+      "url": "https://web.archive.org/web/20260210130028id_/https://cdn.alt-mp.com/client/release/x64_win32/libs/libcrypto-3-x64.dll"
+    },
+    {
+      "file": "libs/libssl-3-x64.dll",
+      "bytes": 558200,
+      "sha1": "1a439d4ba6057feff8b49d37db9752eff16cc25d",
+      "source": "web.archive.org",
+      "url": "https://web.archive.org/web/20260210130303id_/https://cdn.alt-mp.com/client/release/x64_win32/libs/libssl-3-x64.dll"
+    },
+    {
+      "file": "libs/resources.pak",
+      "bytes": 8945807,
+      "sha1": "a184ccc58abd27b028d50590390d6ea15332c557",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "libs/snapshot_blob.bin",
+      "bytes": 318150,
+      "sha1": "2c68fd6e34e77f2f8faad43543fb32aa4407581f",
+      "source": "web.archive.org",
+      "url": "https://web.archive.org/web/20260210130115id_/https://cdn.alt-mp.com/client/release/x64_win32/libs/snapshot_blob.bin"
+    },
+    {
+      "file": "libs/symbolinfo.bin",
+      "bytes": 12,
+      "sha1": "802e1af4fc7d33ecb09ca1c201dccd4a0ad1d7cc",
+      "source": "web.archive.org",
+      "url": "https://web.archive.org/web/20260210130046id_/https://cdn.alt-mp.com/client/release/x64_win32/libs/symbolinfo.bin"
+    },
+    {
+      "file": "libs/v8_context_snapshot.bin",
+      "bytes": 690349,
+      "sha1": "e6744c119c163728aa245b83b8fb82dbf97d01fa",
+      "source": "web.archive.org",
+      "url": "https://web.archive.org/web/20260210130336id_/https://cdn.alt-mp.com/client/release/x64_win32/libs/v8_context_snapshot.bin"
+    },
+    {
+      "file": "libs/vk_swiftshader.dll",
+      "bytes": 5320704,
+      "sha1": "078bd57f6415659a4cf2a080e3b01bde5ad97cf8",
+      "source": "web.archive.org",
+      "url": "https://web.archive.org/web/20250228042514id_/https://cdn.alt-mp.com/client/release/x64_win32/libs/vk_swiftshader.dll"
+    },
+    {
+      "file": "libs/vk_swiftshader_icd.json",
+      "bytes": 106,
+      "sha1": "9c06735c31cec00600fd763a92f8112d085bd12a",
+      "source": "web.archive.org",
+      "url": "https://web.archive.org/web/20260210130336id_/https://cdn.alt-mp.com/client/release/x64_win32/libs/vk_swiftshader_icd.json"
+    },
+    {
+      "file": "libs/vulkan-1.dll",
+      "bytes": 882176,
+      "sha1": "373d6eca3a35aecd5e67ac35aab1863b91737239",
+      "source": "web.archive.org",
+      "url": "https://web.archive.org/web/20250228032149id_/https://cdn.alt-mp.com/client/release/x64_win32/libs/vulkan-1.dll"
+    },
+    {
+      "file": "libs/zlib1.dll",
+      "bytes": 98424,
+      "sha1": "63c9c69f8a2be7c19acabdcc87a9bfe9dbea2db7",
+      "source": "web.archive.org",
+      "url": "https://web.archive.org/web/20250228031009id_/https://cdn.alt-mp.com/client/release/x64_win32/libs/zlib1.dll"
+    },
+    {
+      "file": "cef/locales/af.pak",
+      "bytes": 561208,
+      "sha1": "614d2e5601a693d99de10dfc6b5e0ab0867f0d84",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/am.pak",
+      "bytes": 902083,
+      "sha1": "1a21bf2851042a00fbcbad0cde1260ca192bbdea",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/ar.pak",
+      "bytes": 993180,
+      "sha1": "660549b4ed043f145066caf16d1274f76c6d558e",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/bg.pak",
+      "bytes": 1028875,
+      "sha1": "f2fee3216c4e675e8ef75b53982036fcf8dbee73",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/bn.pak",
+      "bytes": 1321037,
+      "sha1": "287c1cfbaf94a12ccb1ca9fcb93ccba3ca70dc19",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/ca.pak",
+      "bytes": 637121,
+      "sha1": "5a3c6f25d6e129a9623b49e658e03511a53e7a35",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/cs.pak",
+      "bytes": 649213,
+      "sha1": "f354c36cd04016dd0f86e017ad577b4d1aca2533",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/da.pak",
+      "bytes": 590764,
+      "sha1": "c728ccdb7b0dec4be1af1a1398f712b3d0567f11",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/de.pak",
+      "bytes": 635462,
+      "sha1": "01fb6ec400fa52278d1125c734b02c3539c5baae",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/el.pak",
+      "bytes": 1125223,
+      "sha1": "7aeae7e2f9c6172fb0d16663ae768bac23f199e5",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/en-GB.pak",
+      "bytes": 512061,
+      "sha1": "64aab80377cd079b1ed2b0885b6bea2c38b7b76c",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/en-US.pak",
+      "bytes": 517076,
+      "sha1": "34d5b3b015093589312cb44fd13005c4a5c8d586",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/es-419.pak",
+      "bytes": 622952,
+      "sha1": "877364c9f769260d98dc0d30819c651cccf1a01c",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/es.pak",
+      "bytes": 620831,
+      "sha1": "c0dc7d596ea70ee73df965fabf1cc2e25b4abfab",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/et.pak",
+      "bytes": 567072,
+      "sha1": "3aab33d97bb68ccaa5788ae8e907bc5c8493e549",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/fa.pak",
+      "bytes": 916632,
+      "sha1": "12c72b5763704a354871542e5946eadc25a8e394",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/fi.pak",
+      "bytes": 575631,
+      "sha1": "feb6e575de85b1d06ce21257d587cc13a554044a",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/fil.pak",
+      "bytes": 651307,
+      "sha1": "868854c707141caa510016207b7d1d3e7be15a66",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/fr.pak",
+      "bytes": 673149,
+      "sha1": "02d47a08bed9db8b73cb9166e6b50f4a6803f283",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/gu.pak",
+      "bytes": 1309773,
+      "sha1": "56d648228799e6606a325d7eb07b4d84ea065f93",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/he.pak",
+      "bytes": 811061,
+      "sha1": "621eb6d343cd3bddd041b8c73d6d8831ae32f2f2",
+      "source": "web.archive.org",
+      "url": "https://web.archive.org/web/20250228033143id_/https://cdn.alt-mp.com/client/release/x64_win32/cef/locales/he.pak"
+    },
+    {
+      "file": "cef/locales/hi.pak",
+      "bytes": 1389069,
+      "sha1": "d0c3e8160b3460c8fe7b225cc93b2d8ec6cdfe03",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/hr.pak",
+      "bytes": 626079,
+      "sha1": "f4efce05ee734c08734d70494629aad222afe563",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/hu.pak",
+      "bytes": 673770,
+      "sha1": "aa18be0487207e015254bedced7ee0d033674f73",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/id.pak",
+      "bytes": 557514,
+      "sha1": "95d8cb0232a2da818c6cc51fe1a75ad96dab7905",
+      "source": "web.archive.org",
+      "url": "https://web.archive.org/web/20250228062016id_/https://cdn.alt-mp.com/client/release/x64_win32/cef/locales/id.pak"
+    },
+    {
+      "file": "cef/locales/it.pak",
+      "bytes": 618432,
+      "sha1": "60bbdf9185f52facd3e2d2dd00db90a53b245554",
+      "source": "web.archive.org",
+      "url": "https://web.archive.org/web/20250228104727id_/https://cdn.alt-mp.com/client/release/x64_win32/cef/locales/it.pak"
+    },
+    {
+      "file": "cef/locales/ja.pak",
+      "bytes": 747656,
+      "sha1": "45a76b5b522e159d6b5ab70e9bb6cc2842553700",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/kn.pak",
+      "bytes": 1484922,
+      "sha1": "3bd758ab03fd1013e98527867d00958c56966477",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/ko.pak",
+      "bytes": 631069,
+      "sha1": "0ead2bd041d971ccb27dff9e0d2e80358c79612c",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/lt.pak",
+      "bytes": 679093,
+      "sha1": "dd71b8178f9a5df6f9d01b7a6c07e2d6d932027a",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/lv.pak",
+      "bytes": 678179,
+      "sha1": "ebb53dfc84365faa748c835b112a8104333811e0",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/ml.pak",
+      "bytes": 1542597,
+      "sha1": "ad0878b3fae2a393608e94606981a2695e27dbd6",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/mr.pak",
+      "bytes": 1276508,
+      "sha1": "20963f53f70bf76369206723f2e6780cc9f778a0",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/ms.pak",
+      "bytes": 584069,
+      "sha1": "a77d1702043112e701964cc7fbf69a5f4c784de9",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/nb.pak",
+      "bytes": 565334,
+      "sha1": "2048ae83aeacb1f5c9c8780c2da648a469c0dd0a",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/nl.pak",
+      "bytes": 585889,
+      "sha1": "db1c9fbf7458a2aef78921d5f3d84acc6c1e0194",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/pl.pak",
+      "bytes": 652844,
+      "sha1": "60578086da61caa304f27f9148e7bc302fc80972",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/pt-BR.pak",
+      "bytes": 611978,
+      "sha1": "278ea30a076190a20b8ab3bdf6ff5690bfec654f",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/pt-PT.pak",
+      "bytes": 616994,
+      "sha1": "a2df5f78de0b5019310a3f5a28908fd9888de42a",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/ro.pak",
+      "bytes": 637709,
+      "sha1": "4a111612136238118d065b3b69a1cf5a179babbb",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/ru.pak",
+      "bytes": 1044026,
+      "sha1": "16b4d2ce8a66872f20ef2c849cfa7e8763e3cd0f",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/sk.pak",
+      "bytes": 659480,
+      "sha1": "873823251a7f68519b03a0f3f07c97a43c8043d3",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/sl.pak",
+      "bytes": 632595,
+      "sha1": "7d0bfb760301bedb57fafd4e9c4afd503aea9123",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/sr.pak",
+      "bytes": 968767,
+      "sha1": "edbcea21a8b62e35de55167b8afc75814828c8bd",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/sv.pak",
+      "bytes": 569958,
+      "sha1": "d2dccc0ba29cd11d49043d0e4a111bdf2f81b4cd",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/sw.pak",
+      "bytes": 600857,
+      "sha1": "4a5fd611d0d5c0ff6e12e23b9e074a9f84cacef7",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/ta.pak",
+      "bytes": 1535260,
+      "sha1": "61edd3578dded913979144ec0db87efc5656a6a0",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/te.pak",
+      "bytes": 1418730,
+      "sha1": "5dc575d8947aa92631103f6073fc5218525bae3e",
+      "source": "web.archive.org",
+      "url": "https://web.archive.org/web/20250228091201id_/https://cdn.alt-mp.com/client/release/x64_win32/cef/locales/te.pak"
+    },
+    {
+      "file": "cef/locales/th.pak",
+      "bytes": 1193516,
+      "sha1": "2f568237361d38bd063547f925ac8517075b52e0",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/tr.pak",
+      "bytes": 611773,
+      "sha1": "0a1016657f2580a2fced234bc1d656fc56c9906b",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/uk.pak",
+      "bytes": 1044259,
+      "sha1": "0a434aab792cb3dcf46ce46d59af87ee9f7b0d11",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/ur.pak",
+      "bytes": 910039,
+      "sha1": "cf82204d947a4ec30e4c5e153393cfa5bccbdf59",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/vi.pak",
+      "bytes": 724970,
+      "sha1": "84bf1ba8297ef5705e51bee25fb5f8565feafd24",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/zh-CN.pak",
+      "bytes": 523692,
+      "sha1": "01163dd7426553838ee361481555d83d6eef66a3",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    },
+    {
+      "file": "cef/locales/zh-TW.pak",
+      "bytes": 520531,
+      "sha1": "19cf9cbcc679cbccbdde1251d1539f67dff4890e",
+      "source": "local_verified_against_archive_manifest",
+      "url": null
+    }
+  ],
+  "launcher_sha256": "81b1ecfa2e9d6ca98f590b699cf377a2f43d51563547fbdbd24b07c85affcea6"
+}
